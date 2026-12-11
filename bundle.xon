@@ -23,7 +23,7 @@
 ; sed's argv).
 (requires-bundle "grep")
 
-(requires-release "v0.68.0")
+(requires-release "v0.69.0")
 
 (entry run)
 
